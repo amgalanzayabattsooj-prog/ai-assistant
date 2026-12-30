@@ -10,18 +10,18 @@ export const metadata: Metadata = {
 };
 
 const RootLayout = ({ children }: { children: ReactNode }) => (
-  <ClerkProvider>
-    <html lang="en">
-      <body className="bg-[#091414] font-sans text-zinc-100 antialiased scheme-dark">
+  <html lang="en">
+    <body className="bg-[#091414] font-sans text-zinc-100 antialiased scheme-dark">
+      <ClerkProvider>
         <Show when="signed-in" fallback={<SignInWelcome />}>
           <div className="flex h-dvh flex-col">
             <AppHeader />
             {children}
           </div>
         </Show>
-      </body>
-    </html>
-  </ClerkProvider>
+      </ClerkProvider>
+    </body>
+  </html>
 );
 
 export default RootLayout;
