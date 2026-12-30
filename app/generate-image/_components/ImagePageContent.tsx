@@ -66,7 +66,7 @@ export const ImagePageContent = () => {
             <a
               href={image}
               download="ai-image.png"
-              className="ml-auto flex w-fit items-center justify-center gap-1.5 rounded-xl bg-cyan-500 px-3 py-1.5 text-xs font-medium text-white transition-colors hover:bg-cyan-400"
+              className="ml-auto flex h-10 w-fit items-center mt-3 justify-center gap-2 rounded-xl bg-teal-300 px-3 text-sm font-medium text-black transition-colors hover:bg-teal-400"
             >
               <Download size={14} /> Download
             </a>
